@@ -2,9 +2,9 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4c1d95,45:4338ca,100:0891b2&height=180&section=header&text=Vivek%20Singh&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=44" width="100%" alt="Vivek Singh" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&pause=1500&color=818CF8&center=true&vCenter=true&width=780&height=40&lines=Backend-heavy+full-stack+engineer+%E2%80%94+Java+%C2%B7+TypeScript+%C2%B7+Python+%C2%B7+Go;18-21M+authorization+requests%2Fday+at+99.999%25+uptime;I+ship+GenAI+pipelines+that+fix+drift%2C+CVEs%2C+and+release+cadence" alt="What I do" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&pause=1500&color=818CF8&center=true&vCenter=true&width=780&height=40&lines=Backend-heavy+full-stack+engineer+%E2%80%94+Java+%C2%B7+TypeScript+%C2%B7+Python+%C2%B7+Go;Authorization%2C+configuration%2C+and+the+AI+pipelines+that+audit+both;Enterprise+banking+systems+%E2%80%94+mostly+backend%2C+all+of+it+shipped" alt="What I do" />
 
-`India` &nbsp;•&nbsp; `4+ years in regulated enterprise finance` &nbsp;•&nbsp; `open to backend / platform / AI-infra roles`
+`India` &nbsp;•&nbsp; `4+ years building enterprise financial systems` &nbsp;•&nbsp; `open to backend / platform / AI-infra roles`
 
 <a href="https://www.linkedin.com/in/vivek-alt/"><img src="https://img.shields.io/badge/LinkedIn-Vivek%20Singh-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:itsviveksng@gmail.com"><img src="https://img.shields.io/badge/Email-itsviveksng%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
@@ -21,33 +21,24 @@
 public record Engineer(
     String   name,    // Vivek Singh
     String[] core,    // Java 17 · Spring Boot · Go (Gin) · TypeScript · Python
-    String   scale,   // 18-21M authz requests/day · 3,000+ branches · 99.999% uptime
-    String   edge     // GenAI + agentic pipelines for drift, CVEs, release cadence
+    String   domain,  // enterprise banking: authorization, branch ops, delivery tooling
+    String   thing    // AI pipelines that audit infrastructure and fix what breaks
 ) {}
 ```
 
 I build the boring parts of finance software until they stop being interesting: authorization
-at scale, configuration that doesn't drift, releases that don't need a war room. Four years at
-**Wells Fargo** on a banking platform serving **18–21M requests/day** from **3,000+ branches** at
-**99.999% availability** — mostly backend, all of it shipped.
+that every service can trust, configuration that stays where it was put, and releases that don't
+need a war room. Four years at **Wells Fargo**, most of it in the seam between the services the
+branch network runs on and the delivery machinery that ships them.
 
-The interesting half is **AI in the delivery path**: RAG over infrastructure manifests, MCP
-servers wired into SonarQube and Checkmarx, agentic remediation of real CVEs.
+Lately the interesting half is **AI in the delivery path** — RAG over infrastructure manifests,
+MCP servers wired into the security toolchain, agents that remediate instead of suggesting.
 
-- **Java 17 / Spring Boot** — centralized ABAC authorization engine in front of 10+ services; Redis decision cache, G1GC tuning, P95 −20%, JUnit coverage 60% → 85%
-- **Go (Gin)** — the org's first production Go service: config sync across 15+ endpoints, state-diffing in Redis, automated drift patching, incidents **−28%**
-- **Python · LangChain · LangGraph · Pinecone** — semantic CI/CD drift detection over live Jenkins/Harness YAML with a Slack human-in-the-loop gate, non-compliance **−35%**
-- **TypeScript / React / Redux Saga** — from a sole-developer 0→1 token approval platform to a 1,000-user pilot scaled across 3,000+ branches
-- **How I work** — own it end to end, write the migration spec, measure before and after, leave the tests behind
-
----
-
-### `$ cat ./impact`
-
-| | | | |
-|:---:|:---:|:---:|:---:|
-| **18–21M** | **99.999%** | **3,000+** | **1.5 → 4** |
-| authz requests / day | platform uptime | branches served | releases / month |
+- **Java 17 / Spring Boot** — a centralized ABAC authorization service that answers every access question in the org, backed by a Redis decision cache so entitlement changes propagate without a redeploy
+- **Go (Gin)** — configuration synchronization and drift remediation: poll the apps, diff against truth, patch what moved. The first Go service the org put in production
+- **Python · LangChain · LangGraph · Pinecone** — semantic audit of Jenkins and Harness manifests, catching drift that a textual diff reads as noise, with a human approval gate before anything reaches production
+- **TypeScript / React / Redux Saga** — branch-facing front ends, from a token approval platform built 0→1 to waitlist and appointment workflows across the branch network
+- **How I work** — own it end to end, write the migration spec first, measure before and after, leave the tests behind
 
 ---
 
@@ -70,11 +61,11 @@ servers wired into SonarQube and Checkmarx, agentic remediation of real CVEs.
 #### 🔐 Enterprise ABAC Authorization Engine
 `Java 17` · `Spring Boot` · `Redis`
 
-Centralized attribute-based access control microservice serving **18–21M authorization requests/day** across 10+ downstream services, with a distributed Redis decision cache on sub-30s TTL.
+One place where access decisions get made. Services ask, the engine answers — resolving a user's attributes, branch jurisdiction and function authorities against a policy model instead of every application reimplementing its own permission checks.
 
-P50 authorization latency **−10%** without weakening the policy model.
+A distributed Redis cache holds decisions on short TTLs, so a revoked entitlement stops working quickly while the hot path stays cheap. Ten-plus downstream services depend on it.
 
-<img src="https://img.shields.io/badge/18--21M-req%2Fday-818cf8?style=flat-square" alt="18-21M req/day" />
+<img src="https://img.shields.io/badge/platform-service-818cf8?style=flat-square" alt="platform service" /> <img src="https://img.shields.io/badge/multi--tenant%20policy-22d3ee?style=flat-square" alt="policy" />
 
 </td>
 <td width="50%" valign="top">
@@ -82,11 +73,11 @@ P50 authorization latency **−10%** without weakening the policy model.
 #### ⚙️ Go Config Sync & Auto-Remediation
 `Go` · `Gin` · `Redis`
 
-The organization's **first production Go microservice**: polls 15+ config endpoints, state-diffs against an in-memory Redis store, and patches drift automatically.
+Configuration drift is quiet: a value changes in one environment, nobody notices, and a deploy behaves differently than the last one. This service polls the config endpoints of every registered application, keeps an in-memory snapshot in Redis, and diffs what it finds against what should be there.
 
-Config-related incidents **−28%**, then expanded across 3 more pipelines.
+When it finds divergence it patches it, records the change, and moves on — so drift gets fixed before it becomes an incident. Written as the org's first production Go service.
 
-<img src="https://img.shields.io/badge/incidents-%E2%88%9228%25-22d3ee?style=flat-square" alt="incidents -28%" />
+<img src="https://img.shields.io/badge/auto--remediation-818cf8?style=flat-square" alt="auto remediation" /> <img src="https://img.shields.io/badge/state%20diffing-22d3ee?style=flat-square" alt="state diffing" />
 
 </td>
 </tr>
@@ -96,11 +87,11 @@ Config-related incidents **−28%**, then expanded across 3 more pipelines.
 #### 🧠 LLM-Powered CI/CD Drift Detection
 `Python` · `LangChain` · `LangGraph` · `Pinecone`
 
-Self-healing RAG auditing pipeline that semantically parses live Jenkins and Harness YAML via webhooks, with a Slack human-in-the-loop gate before production.
+Jenkins and Harness manifests drift in ways textual diffing reads as noise: a stage renamed, a credential reference moved, an approval step quietly dropped. Rule-based tools can't tell those apart from cosmetic edits.
 
-Non-compliance incidents **−35%**; manual audits eliminated on 10+ pipelines.
+This pipeline embeds pipeline configurations in Pinecone, retrieves semantically similar baselines, and asks an LLM whether the difference changes what the pipeline actually does. Production changes wait behind a Slack human-in-the-loop gate, and the audit trail writes itself.
 
-<img src="https://img.shields.io/badge/non--compliance-%E2%88%9235%25-818cf8?style=flat-square" alt="non-compliance -35%" />
+<img src="https://img.shields.io/badge/RAG%20audit-818cf8?style=flat-square" alt="RAG audit" /> <img src="https://img.shields.io/badge/human--in--the--loop-22d3ee?style=flat-square" alt="HITL" />
 
 </td>
 <td width="50%" valign="top">
@@ -108,15 +99,21 @@ Non-compliance incidents **−35%**; manual audits eliminated on 10+ pipelines.
 #### 🤖 Agentic Vulnerability Remediation
 `LangChain` · `MCP` · `Claude` · `Devin`
 
-Autonomous remediation harness built on custom MCP servers over SonarQube, Checkmarx and CVE feeds, paired with AI-generated BDD/JUnit tests.
+Custom MCP servers expose SonarQube, Checkmarx and CVE feeds to Claude and Devin, so an agent can read a finding, trace it to the offending code, propose a patch, and generate the regression test that proves it worked.
 
-**65+** app CVEs and **100+** library vulnerabilities cleared; release cadence **1.5 → 4 per month**.
+The loop runs unattended in the background of a release instead of queueing behind a human triaging a scanner report. Paired with AI-assisted BDD and JUnit generation so coverage rises as the fixes land.
 
-<img src="https://img.shields.io/badge/65%2B-CVEs%20closed-2ea043?style=flat-square" alt="65+ CVEs" />
+<img src="https://img.shields.io/badge/MCP%20servers-818cf8?style=flat-square" alt="MCP" /> <img src="https://img.shields.io/badge/agent%20harness-22d3ee?style=flat-square" alt="agent harness" />
 
 </td>
 </tr>
 </table>
+
+#### also built
+
+**Role-Impersonation Switcher** — `Java` · `Spring Boot` · `React` · `Redis` — internal utility that lets a developer or tester switch ABAC personas, branch jurisdictions and function authorities at runtime through custom auth headers and Redis session injection, with no database mutation and no seeded test accounts.
+
+**AI Resume Generator & Application Tracker** — `TypeScript` · `React` · `WebExtensions` · LLM APIs — privacy-first, zero-backend take on the job hunt: a BYOK client and browser extension that parse a live job description, map it against a master career profile, generate an ATS-oriented resume, and track the pipeline.
 
 #### things you can actually read
 
@@ -126,14 +123,14 @@ Autonomous remediation harness built on custom MCP servers over SonarQube, Check
 
 **[LearnHarness Pocket](https://github.com/vivek-alt/learnharness-pocket)** — `Kotlin` · `Compose Multiplatform`
 
-Native Android port of an AI agent harness for learning: framework-free domain core, agent loop ported from the TypeScript reference, **975 tests green**, signed release pipeline.
+Native Android port of an AI agent harness that teaches a difficult subject one reasoning step at a time: a framework-free domain core, the agent loop ported from the TypeScript reference, and a test suite carried across with it.
 
 </td>
 <td width="50%" valign="top">
 
 **[Albion Market Checker](https://github.com/vivek-alt/aom-checker)** — `React 18` · `JavaScript`
 
-Market arbitrage calculator for bonus cities and the black market — profit/weight, ROI, and sortable data grids over thousands of items, fully client-side.
+Market arbitrage calculator for a game economy — bonus-city profit, black-market travel margin, profit per weight and ROI over thousands of items, in sortable grids that run entirely in the browser.
 
 </td>
 </tr>
