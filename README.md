@@ -7,7 +7,7 @@
 `India` &nbsp;•&nbsp; `4+ years in regulated enterprise finance` &nbsp;•&nbsp; `open to backend / platform / AI-infra roles`
 
 <a href="https://www.linkedin.com/in/vivek-alt/"><img src="https://img.shields.io/badge/LinkedIn-Vivek%20Singh-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:er.vivek.1698@gmail.com"><img src="https://img.shields.io/badge/Email-er.vivek.1698%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="mailto:itsviveksng@gmail.com"><img src="https://img.shields.io/badge/Email-itsviveksng%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
 <a href="https://github.com/vivek-alt?tab=repositories"><img src="https://img.shields.io/badge/Repositories-see%20all-181717?style=flat-square&logo=github&logoColor=white" alt="Repositories" /></a>
 <img src="https://img.shields.io/badge/Status-immediate%20joiner-2ea043?style=flat-square" alt="Status" />
 
@@ -166,7 +166,7 @@ Market arbitrage calculator for bonus cities and the black market — profit/wei
 
 <div align="center">
 
-**Hiring for backend, platform, or AI-infrastructure work?** → [LinkedIn](https://www.linkedin.com/in/vivek-alt/) · [er.vivek.1698@gmail.com](mailto:er.vivek.1698@gmail.com)
+**Hiring for backend, platform, or AI-infrastructure work?** → [LinkedIn](https://www.linkedin.com/in/vivek-alt/) · [itsviveksng@gmail.com](mailto:itsviveksng@gmail.com)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0891b2,55:4338ca,100:4c1d95&height=110&section=footer" width="100%" alt="footer" />
 
