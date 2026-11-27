@@ -119,8 +119,8 @@ Working notebooks for datasets and models — the scratchpad where experiments e
   <img height="180" src="https://github-readme-stats.vercel.app/api?username=vivek-alt&show_icons=true&include_all_commits=true&hide_border=true&rank_icon=github&bg_color=00000000&title_color=4338ca&icon_color=0891b2&text_color=24292f&border_color=d0d7de" alt="GitHub stats" />
 </picture>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=vivek-alt&layout=compact&langs_count=8&hide_border=true&bg_color=00000000&title_color=818cf8&text_color=c9d1d9&border_color=30363d" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vivek-alt&layout=compact&langs_count=8&hide_border=true&bg_color=00000000&title_color=4338ca&text_color=24292f&border_color=d0d7de" alt="Top languages" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=vivek-alt&layout=compact&langs_count=6&hide=jupyter%20notebook,html,css&hide_border=true&bg_color=00000000&title_color=818cf8&text_color=c9d1d9&border_color=30363d" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vivek-alt&layout=compact&langs_count=6&hide=jupyter%20notebook,html,css&hide_border=true&bg_color=00000000&title_color=4338ca&text_color=24292f&border_color=d0d7de" alt="Top languages" />
 </picture>
 
 <picture>
