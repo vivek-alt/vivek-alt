@@ -142,8 +142,6 @@ Market arbitrage calculator for a game economy — bonus-city profit, black-mark
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=vivek-alt&show=stars,commits,prs,issues&show_icons=true&include_all_commits=true&hide_border=true&rank_icon=github&bg_color=0D1117&title_color=818cf8&icon_color=22d3ee&text_color=c9d1d9&border_color=30363d" alt="GitHub stats" />
-
 <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=vivek-alt&theme=github_dark" alt="Contribution summary" />
 
 <sub>Nearly all of my day job lives in private repositories — the public graph undercounts it.</sub>
