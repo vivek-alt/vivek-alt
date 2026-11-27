@@ -115,13 +115,11 @@ Working notebooks for datasets and models — the scratchpad where experiments e
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=vivek-alt&show=stars,commits,prs,issues&show_icons=true&include_all_commits=true&hide_border=true&rank_icon=github&bg_color=00000000&title_color=818cf8&icon_color=22d3ee&text_color=c9d1d9&border_color=30363d" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=vivek-alt&show=stars,commits,prs,issues&show_icons=true&include_all_commits=true&hide_border=true&rank_icon=github&bg_color=00000000&title_color=4338ca&icon_color=0891b2&text_color=24292f&border_color=d0d7de" alt="GitHub stats" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=vivek-alt&show=stars,commits,prs,issues&show_icons=true&include_all_commits=true&hide_border=true&rank_icon=github&bg_color=0D1117&title_color=818cf8&icon_color=22d3ee&text_color=c9d1d9&border_color=30363d" alt="GitHub stats" />
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=vivek-alt&theme=github_dark" />
-  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=vivek-alt&theme=default" alt="Contribution summary" />
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=vivek-alt&theme=github_dark" alt="Contribution summary" />
 </picture>
 
 <sub>Most of my work lives in private repos — the public graph undercounts it.</sub>
