@@ -14,7 +14,7 @@
 
 <a href="https://www.linkedin.com/in/vivek-alt/"><img src="https://img.shields.io/badge/LinkedIn-Vivek%20Singh-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:er.vivek.1698@gmail.com"><img src="https://img.shields.io/badge/Email-er.vivek.1698%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-<a href="https://github.com/vivek-alt?tab=repositories"><img src="https://img.shields.io/badge/Repositories-7-181717?style=flat-square&logo=github&logoColor=white" alt="Repositories" /></a>
+<a href="https://github.com/vivek-alt?tab=repositories"><img src="https://img.shields.io/badge/Repositories-see%20all-181717?style=flat-square&logo=github&logoColor=white" alt="Repositories" /></a>
 <img src="https://img.shields.io/badge/Status-Immediate%20joiner-2ea043?style=flat-square" alt="Status" />
 
 </div>
