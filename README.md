@@ -115,17 +115,8 @@ Working notebooks for datasets and models — the scratchpad where experiments e
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=vivek-alt&show_icons=true&include_all_commits=true&hide_border=true&rank_icon=github&bg_color=00000000&title_color=818cf8&icon_color=22d3ee&text_color=c9d1d9&border_color=30363d" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=vivek-alt&show_icons=true&include_all_commits=true&hide_border=true&rank_icon=github&bg_color=00000000&title_color=4338ca&icon_color=0891b2&text_color=24292f&border_color=d0d7de" alt="GitHub stats" />
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=vivek-alt&layout=compact&langs_count=6&hide=jupyter%20notebook,html,css&hide_border=true&bg_color=00000000&title_color=818cf8&text_color=c9d1d9&border_color=30363d" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vivek-alt&layout=compact&langs_count=6&hide=jupyter%20notebook,html,css&hide_border=true&bg_color=00000000&title_color=4338ca&text_color=24292f&border_color=d0d7de" alt="Top languages" />
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=vivek-alt&hide_border=true&background=00000000&stroke=30363d&ring=818cf8&fire=22d3ee&currStreakLabel=818cf8&sideLabels=c9d1d9&dates=8b949e" />
-  <img height="165" src="https://streak-stats.demolab.com?user=vivek-alt&hide_border=true&background=00000000&stroke=d0d7de&ring=4338ca&fire=0891b2&currStreakLabel=4338ca&sideLabels=24292f&dates=57606a" alt="Streak" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=vivek-alt&show=stars,commits,prs,issues&show_icons=true&include_all_commits=true&hide_border=true&rank_icon=github&bg_color=00000000&title_color=818cf8&icon_color=22d3ee&text_color=c9d1d9&border_color=30363d" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=vivek-alt&show=stars,commits,prs,issues&show_icons=true&include_all_commits=true&hide_border=true&rank_icon=github&bg_color=00000000&title_color=4338ca&icon_color=0891b2&text_color=24292f&border_color=d0d7de" alt="GitHub stats" />
 </picture>
 
 <picture>
@@ -133,15 +124,20 @@ Working notebooks for datasets and models — the scratchpad where experiments e
   <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=vivek-alt&theme=default" alt="Contribution summary" />
 </picture>
 
+<sub>Most of my work lives in private repos — the public graph undercounts it.</sub>
+
 </div>
 
 ---
 
+<details>
+<summary align="center"><sub>contribution snake</sub></summary>
+
 <div align="center">
-
-<img src="https://raw.githubusercontent.com/vivek-alt/vivek-alt/output/github-snake-dark.svg" width="100%" alt="Contribution snake" />
-
+  <img src="https://raw.githubusercontent.com/vivek-alt/vivek-alt/output/github-snake-dark.svg" width="100%" alt="Contribution snake" />
 </div>
+
+</details>
 
 ---
 
