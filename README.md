@@ -78,34 +78,11 @@ Every mutation appends to a **hash-chained audit log**: each record carries the 
 
 #### smaller repos
 
-<table>
-<tr>
-<td width="33%" valign="top">
+**[aom-checker](https://github.com/vivek-alt/aom-checker)** — `React 18` · `JavaScript`
 
-**[aom-checker](https://github.com/vivek-alt/aom-checker)**
-`React 18` · `JavaScript`
+Market arbitrage calculator for a game economy — bonus-city profit, black-market travel margin, profit per weight and ROI over thousands of items in sortable grids, entirely client-side. The one older repo still worth a click.
 
-Market arbitrage calculator for a game economy — bonus-city profit, black-market travel margin, profit per weight and ROI over thousands of items in sortable grids, entirely in the browser.
-
-</td>
-<td width="33%" valign="top">
-
-**[AI-Algorithms-Python](https://github.com/vivek-alt/AI-Algorithms-Python)**
-`Python` · `NumPy`
-
-Search, optimization and learning routines rebuilt from first principles — written to understand the machinery instead of calling the library that already has it.
-
-</td>
-<td width="33%" valign="top">
-
-**[python-notebooks](https://github.com/vivek-alt/python-notebooks)**
-`Jupyter` · `pandas` · `scikit-learn`
-
-Working notebooks over datasets and models: the scratchpad where an experiment either earns its way into a repo or quietly doesn't.
-
-</td>
-</tr>
-</table>
+<sub>**From 2020, unmaintained:** [AI-Algorithms-Python](https://github.com/vivek-alt/AI-Algorithms-Python) (A*, simulated annealing, tabu search, water-jug BFS/DFS) · [All-Programs](https://github.com/vivek-alt/All-Programs) (C++ exercise archive) · [python-notebooks](https://github.com/vivek-alt/python-notebooks) (seaborn practice). Coursework, kept for the record.</sub>
 
 ---
 
