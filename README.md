@@ -155,6 +155,4 @@ At **Wells Fargo**, four years across the platform the branch network runs on:
 
 **Hiring for backend, platform, or AI-infrastructure work?** → [LinkedIn](https://www.linkedin.com/in/vivek-alt/) · [itsviveksng@gmail.com](mailto:itsviveksng@gmail.com)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0891b2,55:4338ca,100:4c1d95&height=110&section=footer" width="100%" alt="footer" />
-
 </div>
