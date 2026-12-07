@@ -127,30 +127,6 @@ At **Wells Fargo**, four years across the platform the branch network runs on:
 
 ---
 
-### `$ cat ./signal`
-
-<div align="center">
-
-<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=vivek-alt&theme=github_dark" alt="Contribution summary" />
-
-<sub>Nearly all of my day job lives in private repositories — the public graph undercounts it.</sub>
-
-</div>
-
-<details>
-<summary align="center"><sub>contribution snake</sub></summary>
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vivek-alt/vivek-alt/output/github-snake-dark.svg" />
-    <img src="https://raw.githubusercontent.com/vivek-alt/vivek-alt/output/github-snake.svg" width="100%" alt="Contribution snake" />
-  </picture>
-</div>
-
-</details>
-
----
-
 <div align="center">
 
 **Hiring for backend, platform, or AI-infrastructure work?** → [LinkedIn](https://www.linkedin.com/in/vivek-alt/) · [itsviveksng@gmail.com](mailto:itsviveksng@gmail.com)
