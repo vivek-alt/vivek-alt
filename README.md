@@ -46,6 +46,8 @@ as "this should not be this annoying to do by hand."
 #### 🔨 [RelationalForge](https://github.com/vivek-alt/RelationalForge)
 `Go` · `CLI` · `code generation`
 
+[![CI](https://github.com/vivek-alt/RelationalForge/actions/workflows/ci.yml/badge.svg)](https://github.com/vivek-alt/RelationalForge/actions/workflows/ci.yml)
+
 A deterministic database mock engine. Point it at a schema and it produces data worth testing against: raw DDL for Postgres, MySQL, SQLite and SQL Server, Prisma schemas, or Go struct tags all normalize into one intermediate representation.
 
 Then the real work — resolving the foreign-key graph. Kahn topological ordering, Tarjan SCC detection, nullable cycles split and patched with post-insert `UPDATE`s, composite keys and composite foreign keys, Prisma's implicit many-to-many join tables synthesized on the way.
@@ -59,6 +61,8 @@ Generation is heuristic, not random: a field inferrer proposes values, an entity
 
 #### 🔐 [Zero-Touch IAM](https://github.com/vivek-alt/zero-touch-iam)
 `Java 21` · `Spring Boot` · `PostgreSQL`
+
+[![CI](https://github.com/vivek-alt/zero-touch-iam/actions/workflows/ci.yml/badge.svg)](https://github.com/vivek-alt/zero-touch-iam/actions/workflows/ci.yml)
 
 A self-hosted, single-tenant identity platform built on one idea: nobody should be provisioning accounts by hand. Directory, roles and groups are records rather than compile-time authorities, so the access model stays data-driven.
 
