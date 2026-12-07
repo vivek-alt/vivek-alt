@@ -93,7 +93,7 @@ The one older repo still worth a click.
 
 **Earlier work, kept for the record** — `Python` · `C++` · `Jupyter`
 
-2020 coursework, unmaintained and not where I'd start reading:
+2020 coursework, archived and unmaintained — kept for the record, not where I'd start reading:
 
 - [AI-Algorithms-Python](https://github.com/vivek-alt/AI-Algorithms-Python) — A*, simulated annealing, tabu search, water-jug BFS/DFS
 - [All-Programs](https://github.com/vivek-alt/All-Programs) — C++ exercise archive and DSA practice
