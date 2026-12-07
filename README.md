@@ -141,7 +141,10 @@ At **Wells Fargo**, four years across the platform the branch network runs on:
 <summary align="center"><sub>contribution snake</sub></summary>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/vivek-alt/vivek-alt/output/github-snake-dark.svg" width="100%" alt="Contribution snake" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vivek-alt/vivek-alt/output/github-snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/vivek-alt/vivek-alt/output/github-snake.svg" width="100%" alt="Contribution snake" />
+  </picture>
 </div>
 
 </details>
