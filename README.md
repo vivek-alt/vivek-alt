@@ -78,11 +78,30 @@ Every mutation appends to a **hash-chained audit log**: each record carries the 
 
 #### smaller repos
 
+<table>
+<tr>
+<td width="50%" valign="top">
+
 **[aom-checker](https://github.com/vivek-alt/aom-checker)** — `React 18` · `JavaScript`
 
-Market arbitrage calculator for a game economy — bonus-city profit, black-market travel margin, profit per weight and ROI over thousands of items in sortable grids, entirely client-side. The one older repo still worth a click.
+Market arbitrage calculator for a game economy — bonus-city profit, black-market travel margin, profit per weight and ROI over thousands of items in sortable grids, entirely client-side.
 
-<sub>**From 2020, unmaintained:** [AI-Algorithms-Python](https://github.com/vivek-alt/AI-Algorithms-Python) (A*, simulated annealing, tabu search, water-jug BFS/DFS) · [All-Programs](https://github.com/vivek-alt/All-Programs) (C++ exercise archive) · [python-notebooks](https://github.com/vivek-alt/python-notebooks) (seaborn practice). Coursework, kept for the record.</sub>
+The one older repo still worth a click.
+
+</td>
+<td width="50%" valign="top">
+
+**Earlier work, kept for the record** — `Python` · `C++` · `Jupyter`
+
+2020 coursework, unmaintained and not where I'd start reading:
+
+- [AI-Algorithms-Python](https://github.com/vivek-alt/AI-Algorithms-Python) — A*, simulated annealing, tabu search, water-jug BFS/DFS
+- [All-Programs](https://github.com/vivek-alt/All-Programs) — C++ exercise archive and DSA practice
+- [python-notebooks](https://github.com/vivek-alt/python-notebooks) — seaborn practice over public datasets
+
+</td>
+</tr>
+</table>
 
 ---
 
